@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Ziel der Weiterbildung nach § 1 WBO",
+  "back": "Qualitätssicherung der ärztlichen Versorgung durch geregelten Erwerb festgelegter Kompetenzen."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Gebiet",
+  "back": "Abgegrenzter Teil der Medizin, in dem die Facharztkompetenz mit festgelegten Inhalten erworben wird."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Schwerpunkt",
+  "back": "Vertiefte Spezialisierung innerhalb eines Gebietes, die auf der Facharztanerkennung aufbaut."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Zusatz-Weiterbildung",
+  "back": "Zusätzliche Qualifikation neben oder nach einem Gebiet, die zu einer eigenen Bezeichnung berechtigt."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Fachkunde",
+  "back": "Nachweis von Kenntnissen und Fertigkeiten, die gesetzliche Vorschriften für bestimmte Tätigkeiten verlangen, etwa im Strahlenschutz."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Kurs-Weiterbildung",
+  "back": "Strukturierte theoretische Unterweisung mit festgelegten Inhalten als Teil der Weiterbildung."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Fallseminar",
+  "back": "Strukturierte Besprechung und Reflexion von Praxisfällen als Lernformat der Weiterbildung."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Kompetenz im Sinne der WBO",
+  "back": "Fähigkeit, Wissen, Erfahrung und Fertigkeiten situationsgerecht und sicher in der ärztlichen Tätigkeit anzuwenden."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Weiterbildungsplan",
+  "back": "Individuelle sachliche und zeitliche Gliederung der Weiterbildung für den Weiterzubildenden."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Richtzahlen",
+  "back": "Orientierungswerte für Untersuchungen und Eingriffe, die zum Kompetenzerwerb erreicht werden sollen."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Voraussetzung für den Beginn der Weiterbildung",
+  "back": "Approbation oder Erlaubnis zur Ausübung des ärztlichen Berufs."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Mindestdauer eines Weiterbildungsabschnitts",
+  "back": "In der Regel drei Monate, kürzere Abschnitte werden nicht angerechnet."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Unterbrechung der Weiterbildung: Grenze pro Kalenderjahr",
+  "back": "Bis zu sechs Wochen wegen Krankheit, Schwangerschaft, Elternzeit und ähnlicher Gründe sind unschädlich, der überschießende Teil wird nicht angerechnet."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Teilzeit in der Weiterbildung: Mindestumfang",
+  "back": "Mindestens die Hälfte der regelmäßigen Wochenarbeitszeit, die Gesamtdauer verlängert sich entsprechend."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Rechenregel für die Dauer bei Teilzeit",
+  "back": "Mindestdauer geteilt durch den Beschäftigungsanteil, zum Beispiel 24 Monate bei 60 Prozent ergeben 40 Monate."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Tätigkeit in eigener Praxis",
+  "back": "Ist in der Regel nicht als Weiterbildung anrechenbar, weil die Anleitung durch einen Befugten fehlt."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Zweite Facharztweiterbildung",
+  "back": "Bereits erworbene Inhalte können angerechnet werden, höchstens bis zur Halbierung der Mindestdauer."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Fehlen geforderte Inhalte nach der Mindestdauer",
+  "back": "Die Weiterbildungszeit verlängert sich, bis die Inhalte nachgewiesen sind."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Weiterbildung: ganztägig und hauptberuflich",
+  "back": "So ist die Weiterbildung in der Regel angelegt, als ärztliche Tätigkeit unter Anleitung eines Befugten."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Wann darf eine Bezeichnung geführt werden?",
+  "back": "Erst nach Anerkennung durch die Ärztekammer, nicht schon nach abgeleisteter Zeit."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Schwerpunkt und Facharzt: Reihenfolge",
+  "back": "Der Schwerpunkt setzt die Facharztanerkennung im zugehörigen Gebiet voraus."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Rechtsnatur der Weiterbildungsordnung",
+  "back": "Satzung der Ärztekammer auf Grundlage des Heilberufsgesetzes."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Gebiete der unmittelbaren Patientenversorgung",
+  "back": "Gebiete, in denen Weiterzubildende Patientinnen und Patienten selbst untersuchen und behandeln."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Wer bestätigt Kompetenzen im Logbuch?",
+  "back": "Der Befugte, der die Weiterbildung persönlich anleitet."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Beispiel: Mindestdauer 36 Monate bei 50 Prozent Teilzeit",
+  "back": "72 Monate, weil die Dauer durch 0,5 geteilt wird."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Beispiel: Mindestdauer 60 Monate, zweite Facharztweiterbildung",
+  "back": "Höchstens 30 Monate sind anrechenbar, also die Hälfte."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Beispiel: sieben Wochen Krankheit im Kalenderjahr",
+  "back": "Eine Woche wird nicht angerechnet, sechs Wochen bleiben unschädlich."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Teilzeit mit 40 Prozent Wochenarbeitszeit",
+  "back": "Unterschreitet die Hälfte und ist daher nicht als Weiterbildung anrechenbar."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Rolle der Mindestdauer",
+  "back": "Untergrenze, die zusätzlich zu den nachzuweisenden Inhalten erreicht werden muss."
+ },
+ {
+  "domain": "wbo_struktur_ziele",
+  "front": "Wechsel der Weiterbildungsstätte",
+  "back": "Bereits bestätigte Abschnitte bleiben anrechenbar, wenn Zeugnis und Logbuch ordnungsgemäß vorliegen."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wie viele Befugnisse im Gebiet darf ein Arzt nach der WBO M-V höchstens haben?",
+  "back": "Höchstens zwei Befugnisse im Gebiet, zusätzlich bis zu zwei für Zusatz-Weiterbildungen."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Für welche Dauer wird eine Erstbefugnis grundsätzlich erteilt?",
+  "back": "Grundsätzlich für ein Jahr, danach wird über die weitere Befugnis neu entschieden."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was bedeutet persönliche Leitung der Weiterbildung?",
+  "back": "Der Befugte trägt die Verantwortung für Inhalte, Beurteilung und Zeugnis. Mitarbeit anderer Ärzte ist möglich, die Leitung bleibt persönlich."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wie oft muss der Befugte mit dem Weiterzubildenden über den Stand sprechen?",
+  "back": "Mindestens jährlich, das Gespräch wird festgehalten."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was ist eine gemeinsame Befugnis?",
+  "back": "Bei Teilzeittätigkeit können mehrere Ärzte gemeinsam befugt werden, wenn sie die Weiterbildung zusammen sicherstellen."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was gehört dem Antrag auf Befugnis bei?",
+  "back": "Ein Weiterbildungsprogramm mit zeitlichem und inhaltlichem Ablauf."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Welche Stelle führt das Verzeichnis der Befugten und Weiterbildungsstätten?",
+  "back": "Die Ärztekammer, damit Weiterzubildende gezielt wählen können."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wozu dient die Evaluation der Weiterbildung?",
+  "back": "Der Qualitätssicherung: Weiterzubildende bewerten Befugte und Stätten."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was ist der Weiterbildungsplan?",
+  "back": "Die zeitliche und inhaltliche Gliederung der Weiterbildung, die zu den Zielen führt."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "In welchen Abständen wird die Zulassung einer Weiterbildungsstätte überprüft?",
+  "back": "In Abständen von fünf Jahren."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was bedeutet Widerrufsvorbehalt bei der Zulassung der Stätte?",
+  "back": "Die Kammer kann die Zulassung widerrufen, wenn Voraussetzungen später entfallen."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was muss eine Stätte für die Zulassung bieten?",
+  "back": "Patientenspektrum, Ausstattung und befugte Ärzte, die die Weiterbildungsinhalte vermitteln können."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was ist eine Verbundbefugnis?",
+  "back": "Die Weiterbildung wird im Verbund mehrerer Stätten vermittelt, sodass zusammen alle Inhalte abgedeckt sind."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Mit wem schließt ein Weiterzubildender im Verbund den Arbeitsvertrag?",
+  "back": "Mit einer der beteiligten Stätten."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wer stellt im Verbund das Zeugnis aus?",
+  "back": "Die jeweilige Stätte beziehungsweise ihr Befugter für den dort abgeleisteten Abschnitt."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wann wird eine Befugnis zurückgenommen?",
+  "back": "Wenn die Voraussetzungen bereits bei Erteilung nicht vorlagen."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wann wird eine Befugnis widerrufen?",
+  "back": "Wenn die Voraussetzungen nachträglich entfallen sind."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Welche Voraussetzung gilt für die erste Befugnis nach der Facharztanerkennung?",
+  "back": "Eine mehrjährige Tätigkeit nach der eigenen Facharztanerkennung."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wie lang muss ein Weiterbildungsabschnitt mindestens sein?",
+  "back": "Mindestens drei Monate."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Ab welchem Umfang zählt Teilzeit für die Weiterbildung?",
+  "back": "Ab der Hälfte der regulären Wochenarbeitszeit."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Ist Tätigkeit in eigener Praxis als Weiterbildung anrechenbar?",
+  "back": "In der Regel nicht."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wie lange bleiben Unterbrechungen unschädlich?",
+  "back": "Bis zu sechs Wochen pro Kalenderjahr, Urlaub gilt nicht als Unterbrechung."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wie wirkt sich eine zweite Facharztweiterbildung auf die Mindestdauer aus?",
+  "back": "Die Mindestdauer darf höchstens halbiert werden."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wann ist ein Zeugnis auf Antrag auszustellen?",
+  "back": "Innerhalb von drei Monaten, beim Ausscheiden unverzüglich."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Welche Angaben gehören zusätzlich in das Zeugnis bei Teilzeit?",
+  "back": "Teilzeit und Unterbrechungen, damit die Kammer die anrechenbare Zeit berechnen kann."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Wie oft bestätigt der Befugte das Logbuch?",
+  "back": "Mindestens jährlich."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "In welcher Form wird das Logbuch geführt?",
+  "back": "Elektronisch und fortlaufend."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Welche Aufgabe haben Fachkommissionen der Kammer?",
+  "back": "Sie beraten den Vorstand und stellen Fachprüfer."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Welche Stelle erteilt Befugnisse und Zulassungen?",
+  "back": "Die Ärztekammer Mecklenburg-Vorpommern."
+ },
+ {
+  "domain": "wbo_befugnis_staette",
+  "front": "Was muss der Befugte zu Beginn der Weiterbildung tun?",
+  "back": "Der Kammer den Beginn der Weiterbildung melden."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wozu dient das Logbuch?",
+  "back": "Es dokumentiert fortlaufend die erworbenen Kompetenzen und Inhalte der Weiterbildung und ist Nachweis für die Zulassung zur Prüfung."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wie oft muss der Befugte das Logbuch mindestens bestätigen?",
+  "back": "Mindestens jährlich."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wer führt das Logbuch?",
+  "back": "Die Weiterzubildende oder der Weiterzubildende selbst, der Befugte bestätigt die Einträge."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Darf ein Logbuch elektronisch geführt werden?",
+  "back": "Ja, eine elektronische Führung ist zulässig. Die Bestätigung durch den Befugten bleibt nötig."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Welche Frist gilt für ein Weiterbildungszeugnis auf Antrag?",
+  "back": "Das Zeugnis ist innerhalb von drei Monaten nach Antrag auszustellen."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wann ist ein Zeugnis unverzüglich auszustellen?",
+  "back": "Beim Ausscheiden aus der Weiterbildungsstätte."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was gehört in ein Weiterbildungszeugnis?",
+  "back": "Dauer, Art und Umfang der Weiterbildung, Teilzeit und Unterbrechungen sowie die vermittelten Inhalte."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wer stellt in der Verbundweiterbildung die Zeugnisse aus?",
+  "back": "Jede beteiligte Weiterbildungsstätte für ihren eigenen Abschnitt."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wie viel Arbeitszeit muss Teilzeit mindestens betragen?",
+  "back": "Mindestens die Hälfte der Wochenarbeitszeit."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Bis zu welcher Dauer sind Unterbrechungen je Kalenderjahr unschädlich?",
+  "back": "Bis zu sechs Wochen. Urlaub zählt nicht als Unterbrechung."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was prüft die Kammer bei der Gleichwertigkeit?",
+  "back": "Ob Inhalt und Dauer einer ausländischen oder anderswo erworbenen Weiterbildung den Anforderungen der Weiterbildungsordnung entsprechen."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wann liegt bei Drittstaaten in der Regel ein wesentlicher Unterschied vor?",
+  "back": "Wenn die Facharztweiterbildung mindestens ein Jahr kürzer war als die deutsche."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wie läuft die Kenntnisprüfung für Drittstaatenabschlüsse ab?",
+  "back": "Nach den Vorschriften über Ausschuss, Verfahren, Mitteilung und Wiederholung der Facharztprüfung (§§ 13 bis 16)."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Spielt die Staatsangehörigkeit bei der Anerkennung eine Rolle?",
+  "back": "Nein, maßgeblich ist, wo die Qualifikation erworben wurde."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was ist die Fachsprachprüfung?",
+  "back": "Eine Prüfung der sprachlichen Eignung für die Berufszulassung. Sie ersetzt die Facharztprüfung nicht."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was bewirken Übergangsbestimmungen?",
+  "back": "Sie regeln, nach welchem Recht bereits begonnene Weiterbildungen abgeschlossen werden können."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was entscheidet die Kammer nach § 11?",
+  "back": "Sie entscheidet im Anerkennungsverfahren über die Anerkennung der Bezeichnung und stellt bei Erfolg die Urkunde aus."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Woran scheitert die Zulassung, wenn das Logbuch fehlt?",
+  "back": "Am fehlenden Nachweis der zeitlichen und inhaltlichen Anforderungen. Die Ablehnung wird schriftlich begründet."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was passiert bei Fälschung von Nachweisen?",
+  "back": "Die Kammer kann die Anerkennung zurücknehmen, nachdem Prüfungsausschuss und Betroffener angehört wurden."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was ist der Unterschied zwischen Logbuch und Weiterbildungsplan?",
+  "back": "Das Logbuch dokumentiert den tatsächlichen Erwerb, der Plan beschreibt die geplante Gliederung der Weiterbildung."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wie lange vor dem Prüfungstermin muss die Ladung erfolgen?",
+  "back": "Mindestens zwei Wochen vorher."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Warum ist nachträgliches Ausfüllen des Logbuchs problematisch?",
+  "back": "Das Logbuch soll kontinuierlich geführt werden, ein nachträglicher Eintrag kann die Kammer zu weiteren Nachweisen veranlassen."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wer entscheidet bei Gleichstand im Prüfungsausschuss?",
+  "back": "Die Stimme des Vorsitzenden gibt den Ausschlag."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Was ist die Wiederholungsregel bei der Kenntnisprüfung?",
+  "back": "Die Wiederholung ist frühestens drei Monate nach der nicht bestandenen Prüfung möglich, sofern keine andere Auflage besteht."
+ },
+ {
+  "domain": "wbo_logbuch_zeugnis_anerkennung",
+  "front": "Wer kann ein Zeugnis ausstellen?",
+  "back": "Der zur Weiterbildung befugte Arzt, der die Weiterbildung persönlich geleitet hat."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Art der Facharztprüfung nach WBO ÄK M-V",
+  "back": "Nicht öffentliches mündliches Fachgespräch vor einem Prüfungsausschuss (§ 14)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Worauf kann sich die Prüfung erstrecken?",
+  "back": "Auf alle vorgeschriebenen Weiterbildungsinhalte und auf die praktische Prüfung ärztlicher Fertigkeiten."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Mindestdauer der Prüfung für Facharzt und Schwerpunkt",
+  "back": "60 Minuten."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Mindestdauer der Prüfung für Zusatz-Weiterbildung und Fachkunde",
+  "back": "30 Minuten."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Mindestfrist für die Ladung zur Prüfung",
+  "back": "Zwei Wochen vor dem Prüfungstermin."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Wann liegt der Prüfungstermin?",
+  "back": "In angemessener Frist nach der Zulassung."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Wer entscheidet über die Zulassung zur Prüfung?",
+  "back": "Die Ärztekammer (§ 12)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Welche Nachweise belegen die Zulassungsvoraussetzungen?",
+  "back": "Zeugnisse und Nachweise einschließlich Logbuch (§ 8 Abs. 1)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Form der Ablehnung oder Rücknahme der Zulassung",
+  "back": "Schriftlich mit Begründung."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Zulassung zur Zusatz-Weiterbildung mit vorgeschriebenem Facharzt",
+  "back": "Erst nach der Anerkennung als Facharzt (§ 12 Abs. 3)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Wer leitet den Prüfungsausschuss?",
+  "back": "Ein Mitglied der Prüfungskommission als Vorsitzender."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Mindestbesetzung des Prüfungsausschusses",
+  "back": "Vorsitzender plus mindestens zwei weitere Ärzte mit der Anerkennung der geprüften Bezeichnung."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Können Naturwissenschaftler im Ausschuss sitzen?",
+  "back": "Ja, gegebenenfalls gehören sie dem Ausschuss an."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Mehrheit bei Beschlüssen des Prüfungsausschusses",
+  "back": "Einfache Mehrheit."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Was gilt bei Stimmengleichheit im Ausschuss?",
+  "back": "Die Stimme des Vorsitzenden entscheidet."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Stellung der Ausschussmitglieder",
+  "back": "Unabhängig und weisungsfrei."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Zusammensetzung der Prüfungskommission",
+  "back": "Sie besteht laut Satzung aus allen Prüfungsvorsitzenden."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Rolle des Assistentenvertreters bei der Prüfung",
+  "back": "Teilnahme erlaubt, kein Stimmrecht."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Rolle der Aufsichtsbehörde bei der Prüfung",
+  "back": "Sie kann ein Mitglied entsenden, das kein Stimmrecht hat."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Aufgabe der Fachkommissionen (§ 13a)",
+  "back": "Sie beraten den Vorstand und stellen die Fachprüfer."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Was ist über die Prüfung anzufertigen?",
+  "back": "Eine Niederschrift (§ 14 Abs. 8)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Folge von Fernbleiben ohne ausreichenden Grund",
+  "back": "Die Prüfung gilt als nicht bestanden."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Folge eines Abbruchs der Prüfung",
+  "back": "Die Prüfung gilt als nicht bestanden (§ 14 Abs. 7)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Nachteilsausgleich in der Prüfung",
+  "back": "Belange von Teilnehmern mit Behinderung sind zu berücksichtigen (§ 14 Abs. 3)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Beschlussmöglichkeiten bei Nichtbestehen",
+  "back": "Verlängerung der Weiterbildungszeit, zusätzlicher Kompetenzerwerb bis zur Wiederholung, sonstige Auflagen, einzeln oder kombiniert."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Mindestverlängerung nach Nichtbestehen",
+  "back": "Drei Monate."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Höchstverlängerung beim Facharzt nach Nichtbestehen",
+  "back": "Zwei Jahre."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Höchstverlängerung bei Schwerpunkt und Zusatz-Weiterbildung",
+  "back": "Ein Jahr."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Wer teilt das Prüfungsergebnis mit?",
+  "back": "Der Vorsitzende des Prüfungsausschusses (§ 15)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Begründung des Nichtbestehens",
+  "back": "Grundsätzlich mündlich durch den Vorsitzenden."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Was erhält, wer die Prüfung besteht?",
+  "back": "Die Anerkennungsurkunde."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Was erhält, wer die Prüfung nicht besteht?",
+  "back": "Einen schriftlichen rechtsmittelfähigen Bescheid."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Wer entscheidet über den Widerspruch?",
+  "back": "Die Ärztekammer."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Früheste Wiederholung der Prüfung",
+  "back": "Drei Monate nach der nicht bestandenen Prüfung, wenn keine andere Auflage erteilt wurde (§ 16)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Ist die Dreimonatsfrist eine feste Frist?",
+  "back": "Nein, sie ist ein frühester Termin, den eine Auflage nach hinten verschieben kann."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Welche Paragraphen gelten bei der Wiederholung entsprechend?",
+  "back": "Die §§ 12 bis 15."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Auflagen einer anderen Kammer",
+  "back": "Sie gelten auch bei der ÄK M-V (§ 16)."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Rücknahme der Anerkennung (§ 17)",
+  "back": "Möglich, wenn die Voraussetzungen nicht gegeben waren."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Anhörung vor der Rücknahme",
+  "back": "Prüfungsausschuss und betroffene Person werden angehört."
+ },
+ {
+  "domain": "wbo_zulassung_pruefung",
+  "front": "Paragraph für Zulassung, Ausschuss, Prüfung, Mitteilung, Wiederholung",
+  "back": "§ 12 Zulassung, § 13 Ausschuss, § 14 Prüfung, § 15 Mitteilung, § 16 Wiederholung."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Rechtsform der Ärztekammer",
+  "back": "Körperschaft des öffentlichen Rechts mit Selbstverwaltung, unter Rechtsaufsicht des Landes."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Kammermitgliedschaft",
+  "back": "Pflicht für Ärzte, die im Kammerbezirk ihren Beruf ausüben."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Berufsordnung: rechtlicher Charakter",
+  "back": "Satzung der Landesärztekammer; die Musterberufsordnung ist nur eine Empfehlung."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Schweigepflicht: Dauer",
+  "back": "Sie besteht über den Tod des Patienten hinaus."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Aufbewahrungsfrist der Patientenakte",
+  "back": "Zehn Jahre nach Abschluss der Behandlung, soweit keine längere Frist gilt."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Fortbildungsnachweis Vertragsärzte",
+  "back": "250 Punkte in fünf Jahren nach SGB V."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Zuweisung gegen Entgelt",
+  "back": "Unzulässig; schützt die Unabhängigkeit der ärztlichen Entscheidung."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Werbung für Ärzte",
+  "back": "Sachliche, berufsbezogene Information ist erlaubt; anpreisende oder irreführende Werbung nicht."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Fernbehandlung",
+  "back": "Im Einzelfall zulässig, wenn der ärztliche Standard gewahrt und der Patient aufgeklärt wird."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Delegation versus Substitution",
+  "back": "Delegation: Arzt bleibt verantwortlich und kontrolliert; Substitution: selbstständige Übernahme durch andere."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Höchstpersönliche ärztliche Leistungen",
+  "back": "Nicht delegierbar, etwa Indikationsstellung, Diagnose, Aufklärung über Eingriffe und operative Kernleistungen."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Gutachterkommission",
+  "back": "Außergerichtliche Begutachtung vermuteter Behandlungsfehler, Ergebnis nicht bindend."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Berufsgerichtsbarkeit",
+  "back": "Ahndet Verstöße gegen Berufspflichten, von Warnung bis Feststellung der Berufsunwürdigkeit."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Zuständigkeit für die Approbation",
+  "back": "Staatliche Landesbehörde, nicht die Ärztekammer."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Ärztekammer versus Kassenärztliche Vereinigung",
+  "back": "Kammer: Berufsrecht und Weiterbildung; KV: vertragsärztliche Versorgung und Honorarverteilung."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Kammerversammlung",
+  "back": "Oberstes Organ der Selbstverwaltung; beschließt Satzungen wie Berufs- und Weiterbildungsordnung."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Offenbarung ohne Einwilligung",
+  "back": "Nur bei gesetzlicher Meldepflicht oder rechtfertigendem Notstand."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Forschung am Menschen",
+  "back": "Vor Beginn ist die Beratung durch eine Ethikkommission erforderlich."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Hilfeleistung im Notfall",
+  "back": "Unabhängig vom Versicherungsstatus zu leisten; Kostenklärung folgt später."
+ },
+ {
+  "domain": "heilberufsgesetz_berufsordnung",
+  "front": "Gutachten",
+  "back": "Nach bestem Wissen, unparteiisch und sorgfältig; ohne Untersuchung nur mit ausdrücklichem Hinweis."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Welche Form verlangt § 630e BGB für die Aufklärung?",
+  "back": "Mündlich durch den Behandelnden oder eine Person mit Befähigung, ergänzend Unterlagen in Textform."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wie rechtzeitig muss aufgeklärt werden?",
+  "back": "So früh, dass der Patient seine Entscheidung wohlüberlegt treffen kann."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Aufbewahrungsfrist der Patientenakte nach § 630f BGB?",
+  "back": "Zehn Jahre nach Abschluss der Behandlung, sofern keine andere Frist gilt."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wann dürfen Einträge in der Patientenakte geändert werden?",
+  "back": "Wenn der ursprüngliche Inhalt erkennbar bleibt und der Zeitpunkt der Änderung feststellbar ist."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was folgt aus einer fehlenden Dokumentation einer wesentlichen Maßnahme?",
+  "back": "Es wird vermutet, dass die Maßnahme nicht getroffen wurde (§ 630h BGB)."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wer beweist die ordnungsgemäße Aufklärung?",
+  "back": "Der Behandelnde trägt die Beweislast."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was bedeutet ein voll beherrschbares Behandlungsrisiko?",
+  "back": "Ein Risiko aus Organisation oder Gerätebereich, bei dessen Verwirklichung ein Behandlungsfehler vermutet wird."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Folge eines groben Behandlungsfehlers im Prozess?",
+  "back": "Umkehr der Beweislast für die Ursächlichkeit des Fehlers für den Schaden."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was regelt § 630g BGB?",
+  "back": "Das Recht des Patienten auf Einsicht in die vollständige Akte, Abschriften gegen Kostenerstattung."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wer darf nach dem Tod eines Patienten Einsicht verlangen?",
+  "back": "Erben bei vermögensrechtlichen, nahe Angehörige bei immateriellen Interessen, falls kein entgegenstehender Wille besteht."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wie lange gilt die ärztliche Schweigepflicht?",
+  "back": "Über den Tod des Patienten hinaus."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was ist der rechtfertigende Notstand nach § 34 StGB in der Praxis?",
+  "back": "Offenbarung eines Geheimnisses zum Schutz eines wesentlich überwiegenden Rechtsguts nach Abwägung."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was gilt für die Notvertretung unter Ehegatten (§ 1358 BGB)?",
+  "back": "Gesundheitssorge für höchstens sechs Monate bei akuter Einwilligungsunfähigkeit."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Vorrang zwischen Vorsorgevollmacht und Betreuung?",
+  "back": "Die Vollmacht hat Vorrang, eine Betreuung wird nur angeordnet, wenn sie erforderlich ist."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Welche Form braucht eine Patientenverfügung?",
+  "back": "Die Schriftform, außerdem müssen die Festlegungen auf die aktuelle Situation zutreffen."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wie kann eine Einwilligung widerrufen werden?",
+  "back": "Jederzeit und formlos."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Welche vier Fähigkeiten umfasst die Einwilligungsfähigkeit?",
+  "back": "Verstehen, Würdigen der Lage, Abwägen und Ausdrücken einer Wahl."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was bedeutet Sicherungsaufklärung?",
+  "back": "Therapeutische Information zum Verhalten, das den Behandlungserfolg sichert (§ 630c BGB)."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was gilt bei der Offenbarung eines Behandlungsfehlers auf Nachfrage?",
+  "back": "Der Behandelnde muss informieren, in Straf- oder Bußgeldverfahren nur mit seiner Zustimmung verwertbar."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wann muss über Kosten vorab informiert werden?",
+  "back": "Wenn die Kosten nicht vollständig von Dritten übernommen werden, in Textform vor der Behandlung."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Die sechs Schritte von SPIKES?",
+  "back": "Setting, Perception, Invitation, Knowledge, Emotions, Strategy und Summary."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was bedeutet NURSE?",
+  "back": "Naming, Understanding, Respecting, Supporting, Exploring: Bausteine für den Umgang mit Emotionen."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was ist ein Warnschuss im Gespräch?",
+  "back": "Ein kurzer Satz, der eine schlechte Nachricht ankündigt und dem Patienten Zeit zur Vorbereitung gibt."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was bedeutet Ask-Tell-Ask?",
+  "back": "Erfragen, was der Patient weiß, passend informieren, dann Verständnis und Reaktion erneut erfragen."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Was ist Teach-back?",
+  "back": "Der Patient gibt das Gehörte in eigenen Worten wieder, um die Verständlichkeit zu prüfen."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Drei Phasen des Shared Decision Making nach Elwyn?",
+  "back": "Team Talk, Option Talk und Decision Talk."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wer sollte bei Sprachbarrieren übersetzen?",
+  "back": "Professionelle Dolmetscher oder Sprachmittler, nicht Kinder oder Angehörige."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Welche Darstellung von Risiken ist am verständlichsten?",
+  "back": "Natürliche Häufigkeiten mit gleichem Bezugsrahmen, zum Beispiel 2 von 100."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Wann gilt eine ärztliche Zwangsmaßnahme als zulässig?",
+  "back": "Als letztes Mittel bei krankheitsbedingter Einwilligungsunfähigkeit, mit gerichtlicher Genehmigung und nach Überzeugungsversuch."
+ },
+ {
+  "domain": "kommunikation_arztrecht",
+  "front": "Welche Folge hatte das BVerfG-Urteil von 2020 zu § 217 StGB?",
+  "back": "Das Verbot der geschäftsmäßigen Förderung der Selbsttötung wurde für nichtig erklärt."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wie lauten die GOÄ-Schwellenwerte?",
+  "back": "2,3 für persönliche ärztliche Leistungen, 1,8 für technische Leistungen, 1,15 für Laborleistungen. Darüber ist eine schriftliche Begründung nötig."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wie hoch sind die GOÄ-Höchstsätze?",
+  "back": "3,5 für persönliche ärztliche Leistungen, 2,5 für technische Leistungen und 1,3 für Laborleistungen. Höhere Sätze erfordern eine Honorarvereinbarung."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was verlangt das Wirtschaftlichkeitsgebot im SGB V?",
+  "back": "Leistungen müssen ausreichend, zweckmäßig und wirtschaftlich sein und dürfen das Maß des Notwendigen nicht überschreiten."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Ab wann zahlt die Krankenkasse Krankengeld?",
+  "back": "Nach Ablauf der sechs Wochen Entgeltfortzahlung durch den Arbeitgeber, bei Arbeitsunfähigkeit wegen derselben Krankheit."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wie hoch ist das Krankengeld und wie lange wird es gezahlt?",
+  "back": "70 Prozent des Brutto, höchstens 90 Prozent des Netto. Höchstens 78 Wochen innerhalb von drei Jahren für dieselbe Krankheit."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was darf der Krankenhausarzt beim Entlassmanagement verordnen?",
+  "back": "Arzneimittel in der kleinsten Packung, Heilmittel, Hilfsmittel und Arbeitsunfähigkeit für bis zu sieben Tage nach der Entlassung."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wie berechnet sich der DRG-Erlös?",
+  "back": "Bewertungsrelation mal Landesbasisfallwert. Die Relativgewichte kalkuliert das InEK jährlich."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was ist die Hauptdiagnose im DRG-System?",
+  "back": "Die Diagnose, die nach Analyse hauptsächlich die Veranlassung des stationären Aufenthalts war."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was bewirken untere und obere Grenzverweildauer?",
+  "back": "Unterschreitung führt zu einem Abschlag je Tag, Überschreitung zu einem Zuschlag je Tag auf die Fallpauschale."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wann kommt es zur Fallzusammenführung?",
+  "back": "Bei Wiederaufnahme innerhalb der oberen Grenzverweildauer in dieselbe Basis-DRG werden die Aufenthalte zu einem Fall zusammengeführt."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Welche Schlüssel braucht die stationäre Kodierung?",
+  "back": "ICD-10-GM für Diagnosen und OPS für Operationen und Prozeduren."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was ist das Pflegebudget?",
+  "back": "Ein krankenhausindividuelles Budget für Pflege am Bett seit 2020, aus den DRG ausgegliedert und nach dem Selbstkostendeckungsprinzip erstattet."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was bedeutet duale Krankenhausfinanzierung?",
+  "back": "Die Länder zahlen die Investitionskosten, die Krankenkassen vergüten die Betriebskosten der Behandlung."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wer plant die Krankenhäuser in Deutschland?",
+  "back": "Die Länder mit dem Krankenhausplan. Die Aufnahme als Plankrankenhaus erfolgt durch Feststellungsbescheid."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was sind Leistungsgruppen und Vorhaltevergütung?",
+  "back": "Leistungsgruppen binden Leistungen an Qualitätskriterien, und die Vorhaltevergütung zahlt einen Teil für das Bereithalten von Strukturen unabhängig von der Fallzahl."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was ist ein Hybrid-DRG?",
+  "back": "Eine einheitliche Vergütung für ausgewählte Leistungen, unabhängig von ambulanter oder stationärer Erbringung."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was ist die ASV?",
+  "back": "Die ambulante spezialfachärztliche Versorgung für komplexe, seltene oder schwer verlaufende Erkrankungen durch ein interdisziplinäres Team."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Welche Aufgabe hat die Kassenärztliche Vereinigung?",
+  "back": "Sicherstellung der ambulanten vertragsärztlichen Versorgung und Verteilung der Gesamtvergütung. Sie ist eine Körperschaft des öffentlichen Rechts."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was ist der Gemeinsame Bundesausschuss?",
+  "back": "Das höchste Beschlussgremium der gemeinsamen Selbstverwaltung. Seine Richtlinien sind für GKV, Ärzte und Krankenhäuser verbindlich."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Was macht das IQWiG?",
+  "back": "Es bewertet Nutzen und Schaden medizinischer Verfahren und Arzneimittel wissenschaftlich. Entscheiden tut der G-BA."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wann darf aut idem ausgeschlossen werden?",
+  "back": "Wenn der Arzt auf dem Rezept das aut-idem-Feld ankreuzt, darf der Apotheker kein anderes wirkstoffgleiches Präparat abgeben."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Welche Voraussetzungen gelten beim Off-Label-Use in der GKV?",
+  "back": "Schwerwiegende Erkrankung, keine Therapiealternative und begründete Aussicht auf Erfolg."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Ab wann gilt man als schwerbehindert?",
+  "back": "Ab einem Grad der Behinderung von 50. Bei 30 oder 40 ist eine Gleichstellung auf Antrag möglich."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wann ist der Durchgangsarzt einzuschalten?",
+  "back": "Bei Arbeitsunfällen, wenn die Arbeitsunfähigkeit über den Unfalltag hinaus dauert oder die Behandlung voraussichtlich länger als eine Woche nötig ist."
+ },
+ {
+  "domain": "abrechnung_versorgung",
+  "front": "Wie lange gilt vorstationäre und nachstationäre Behandlung?",
+  "back": "Vorstationär bis zu drei Behandlungstage in fünf Tagen, nachstationär bis zu sieben Behandlungstage in 14 Tagen."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was bedeutet PDCA?",
+  "back": "Plan, Do, Check, Act: ein Kreislauf aus Planen, Umsetzen, Überprüfen und Anpassen für kontinuierliche Verbesserung."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist ein CIRS?",
+  "back": "Ein Berichtssystem für kritische Ereignisse, in dem Beinahe-Schäden freiwillig und möglichst anonym gemeldet werden, um aus ihnen zu lernen."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist ein Beinahe-Schaden?",
+  "back": "Ein Ereignis, das zu einem Schaden hätte führen können, aber rechtzeitig abgefangen wurde."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist ein Never Event?",
+  "back": "Ein schwerwiegendes, vermeidbares Ereignis, zum Beispiel Eingriff an der falschen Seite oder ein vergessener Fremdkörper."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Welche drei Phasen hat die WHO-Checkliste für sichere Chirurgie?",
+  "back": "Sign-in vor der Einleitung, Team-Time-out vor dem Hautschnitt, Sign-out vor dem Verlassen des Saals."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was gehört zum Sign-out?",
+  "back": "Zählkontrolle von Instrumenten und Tupfern, Beschriftung der Präparate und Hinweise zur Weiterbehandlung."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was bedeutet SBAR?",
+  "back": "Situation, Background (Hintergrund), Assessment (Beurteilung), Recommendation (Empfehlung)."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Nennen Sie die drei Ebenen nach Donabedian.",
+  "back": "Strukturqualität, Prozessqualität und Ergebnisqualität."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was beschreibt das Schweizer-Käse-Modell?",
+  "back": "Schaden entsteht, wenn Lücken mehrerer Sicherheitsbarrieren gleichzeitig zusammentreffen."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Wie berechnet sich die Risikoprioritätszahl in der FMEA?",
+  "back": "Bedeutung mal Auftretenswahrscheinlichkeit mal Entdeckungswahrscheinlichkeit."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist Just Culture?",
+  "back": "Eine Fehlerkultur, die systemische Ursachen analysiert und zwischen Irrtum, riskantem Verhalten und grober Fahrlässigkeit unterscheidet."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was bedeutet Second Victim?",
+  "back": "Mitarbeitende, die nach einem schweren Zwischenfall selbst belastet sind und Unterstützung brauchen."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Warum offene Fragen bei der Patientenidentifikation?",
+  "back": "Weil Suggestivfragen auch von verwirrten Patienten bejaht werden, offene Fragen nach Name und Geburtsdatum sind sicherer."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist Read-back?",
+  "back": "Der Empfänger wiederholt eine Anordnung laut, und der Sender bestätigt, dass sie richtig verstanden wurde."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist ein Sentinel Event?",
+  "back": "Ein schweres, unerwartetes Ereignis mit Tod oder schwerem Schaden, das eine gründliche Analyse auslöst."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist eine Root-Cause-Analysis?",
+  "back": "Ein Verfahren, das durch wiederholtes Fragen die systemischen Ursachen eines Ereignisses sucht."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Wozu dient ein Ishikawa-Diagramm?",
+  "back": "Es ordnet mögliche Ursachen eines Problems nach Kategorien wie Mensch, Organisation, Technik und Material."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was regelt § 630c Abs. 2 BGB zu Behandlungsfehlern?",
+  "back": "Auf Nachfrage oder zur Abwendung gesundheitlicher Gefahren ist über erkennbare Umstände zu informieren."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist Tall-Man-Lettering?",
+  "back": "Hervorhebung unterschiedlicher Namensteile ähnlicher Arzneimittel durch Großbuchstaben, um Verwechslungen zu verringern."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Wie berechnet man eine Rate je 1.000 Katheter-Tage?",
+  "back": "Ereignisse geteilt durch Katheter-Tage mal 1.000."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Wie berechnet man die relative Risikoreduktion?",
+  "back": "Differenz der Raten geteilt durch die Ausgangsrate."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was leistet Risikoadjustierung bei Qualitätsvergleichen?",
+  "back": "Sie berücksichtigt Unterschiede der Patienten, etwa Alter und Begleiterkrankungen, damit Vergleiche fairer werden."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist ein Vier-Augen-Prinzip?",
+  "back": "Eine zweite Person prüft eine kritische Handlung unabhängig, um Fehler abzufangen."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was bedeutet Crew Resource Management?",
+  "back": "Training von Kommunikation, Führung und Teamarbeit zur Vermeidung von Fehlern in komplexen Situationen."
+ },
+ {
+  "domain": "qualitaetsmanagement_sicherheit",
+  "front": "Was ist ein latenter Fehler?",
+  "back": "Eine im System liegende Schwäche, etwa schlechte Organisation, die Fehler erst im Zusammenwirken mit anderen Faktoren auslöst."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Welche fünf Momente der Händehygiene gibt es?",
+  "back": "Vor Patientenkontakt, vor aseptischen Tätigkeiten, nach Kontakt mit infektiösem Material, nach Patientenkontakt, nach Kontakt mit der Patientenumgebung."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie lange dauert die hygienische Händedesinfektion?",
+  "back": "30 Sekunden mit vollständiger Benetzung, sofern der Hersteller nichts anderes festlegt."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Warum reicht bei C. difficile Händedesinfektion nicht?",
+  "back": "Alkohol wirkt nicht sporozid. Deshalb zusätzlich Hände mit Wasser und Seife waschen."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Was ist die Standardtherapie der ersten C.-difficile-Episode?",
+  "back": "Fidaxomicin oral, alternativ Vancomycin oral. Metronidazol ist nicht mehr Mittel der ersten Wahl."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie wird MRSA saniert?",
+  "back": "Mupirocin-Nasensalbe etwa fünf Tage, antiseptische Ganzkörperwaschung und Rachenantiseptik."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Welche Abstriche gehören zum MRSA-Screening?",
+  "back": "Beide Nasenvorhöfe, Rachen und vorhandene Wunden."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Welche Gene kennzeichnen VRE?",
+  "back": "Die Gene vanA und vanB, die Glykopeptidresistenz bei Enterokokken vermitteln."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie wird 3MRGN definiert?",
+  "back": "Resistenz gegen drei der vier Antibiotikagruppen Acylureidopenicilline, Cephalosporine der dritten und vierten Generation, Fluorchinolone und Carbapeneme."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wann gilt 4MRGN?",
+  "back": "Bei Resistenz gegen alle vier Antibiotikagruppen. Es gelten Kontaktisolierung und Einzelzimmer."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Welche Isolierung gilt bei Tuberkulose, Masern und Varizellen?",
+  "back": "Aerogene Isolierung mit FFP2 und geeigneter Raumluftführung."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie lange Tröpfchenisolierung bei Meningokokken?",
+  "back": "Bis 24 Stunden nach Beginn der wirksamen Antibiotikatherapie."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wer meldet Masernverdacht und wann?",
+  "back": "Der Arzt namentlich an das Gesundheitsamt, unverzüglich und spätestens innerhalb von 24 Stunden."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Was ist die KRINKO?",
+  "back": "Die Kommission für Krankenhaushygiene und Infektionsprävention am Robert Koch-Institut, die Empfehlungen zur Hygiene gibt."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Was ist die STIKO?",
+  "back": "Die Ständige Impfkommission am Robert Koch-Institut, die Impfempfehlungen erarbeitet."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie sieht die Antibiotikaprophylaxe vor dem Eingriff aus?",
+  "back": "Einzeldosis innerhalb von 60 Minuten vor dem Hautschnitt."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie wird bei der Haarentfernung vor Operationen vorgegangen?",
+  "back": "Nur wenn nötig, mit Clipper kurz vor dem Eingriff, keine Nassrasur."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Was gehört zum ZVK-Bündel?",
+  "back": "Maximale Barrieremaßnahmen, alkoholische Chlorhexidin-Hautantiseptik und tägliche Prüfung der Indikation."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Was bedeutet Antibiotic Stewardship nach 48 bis 72 Stunden?",
+  "back": "Neubewertung der Therapie, Deeskalation, Fokussierung, Umstellung auf oral und begrenzte Dauer."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wann gilt man gegen Hepatitis B als geschützt?",
+  "back": "Bei einem Anti-HBs von mindestens 10 IE pro Liter. Ziel nach Grundimmunisierung sind 100 IE pro Liter."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie lange und wie früh wird die HIV-PEP gegeben?",
+  "back": "Vier Wochen, so früh wie möglich, spätestens innerhalb von 72 Stunden."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Was gilt nach Nadelstich bei ungeimpftem Exponierten gegenüber HBsAg-positiver Quelle?",
+  "back": "Simultanprophylaxe aus Hepatitis-B-Impfung und Immunglobulin möglichst innerhalb von 24 Stunden."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Gibt es eine PEP gegen Hepatitis C?",
+  "back": "Nein. Es wird kontrolliert mit Antikörpern und PCR, eine akute Infektion kann behandelt werden."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wer muss Masernschutz nachweisen?",
+  "back": "Beschäftigte in medizinischen und Gemeinschaftseinrichtungen, die nach 1970 geboren wurden."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Was ist nach Windpockenkontakt einer immunitätslosen Schwangeren zu tun?",
+  "back": "Varizella-Zoster-Immunglobulin so früh wie möglich, spätestens innerhalb von 96 Stunden."
+ },
+ {
+  "domain": "hygiene_infektionsschutz",
+  "front": "Wie sind Medizinprodukte nach Risiko eingeteilt?",
+  "back": "Kritisch, semikritisch und unkritisch, je nach Kontakt mit Haut, Schleimhaut oder Gewebe."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "S1-Handlungsempfehlung",
+  "back": "Empfehlung einer Expertengruppe ohne systematische Evidenzrecherche und ohne formale Konsensfindung."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "S2k-Leitlinie",
+  "back": "Leitlinie mit strukturierter Konsensfindung eines repräsentativen Gremiums."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "S2e-Leitlinie",
+  "back": "Leitlinie mit systematischer Evidenzrecherche und Bewertung."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "S3-Leitlinie",
+  "back": "Evidenz- und konsensbasiert, mit systematischer Recherche und repräsentativer Besetzung."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Empfehlungsgrade der AWMF",
+  "back": "A heißt soll, B heißt sollte, 0 heißt kann."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Leitlinie versus Richtlinie des G-BA",
+  "back": "Leitlinien sind Orientierungshilfen mit Raum für begründete Abweichung, G-BA-Richtlinien sind verbindlich."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Abweichung von der Leitlinie",
+  "back": "Ist zulässig, wenn sie fachlich begründet und dokumentiert wird."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Number Needed to Treat",
+  "back": "Kehrwert der absoluten Risikoreduktion, zum Beispiel 1 geteilt durch 0,05 gleich 20."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Absolute und relative Risikoreduktion",
+  "back": "Absolut ist die Differenz der Risiken, relativ ist diese Differenz geteilt durch das Kontrollrisiko."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Positiver prädiktiver Wert",
+  "back": "Anteil der wirklich Kranken unter allen positiv Getesteten, er sinkt bei sinkender Prävalenz."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Positiver Likelihood-Quotient",
+  "back": "Sensitivität geteilt durch (1 minus Spezifität)."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Odds Ratio",
+  "back": "Verhältnis der Odds in zwei Gruppen, typisch für Fall-Kontroll-Studien."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Konfidenzintervall und die 1",
+  "back": "Schließt das Intervall eines Verhältnismaßes die 1 ein, ist der Effekt nicht signifikant."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "p-Wert",
+  "back": "Wahrscheinlichkeit für ein so extremes Ergebnis, wenn kein Effekt besteht, nicht die Wahrscheinlichkeit, dass die Therapie wirkt."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Zweck der Randomisierung",
+  "back": "Zufällige Verteilung von Einflussgrößen auf die Gruppen, um Störfaktoren auszugleichen."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Lead-Time-Bias",
+  "back": "Scheinbar längere Überlebenszeit durch frühere Diagnose bei unverändertem Krankheitsverlauf."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Recall-Bias",
+  "back": "Unterschiedliche Erinnerung an Expositionen, typisch bei rückblickenden Befragungen."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Publikationsbias",
+  "back": "Studien mit negativem Ergebnis werden seltener veröffentlicht, ein asymmetrischer Funnel-Plot ist ein Hinweis."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Intention-to-treat",
+  "back": "Analyse aller Randomisierten in der zugeteilten Gruppe, die die Vergleichbarkeit erhält."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Surrogatendpunkt",
+  "back": "Mess- oder Laborwert, der für ein patientenrelevantes Ereignis stellvertretend erhoben wird."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Power einer Studie",
+  "back": "Wahrscheinlichkeit, einen tatsächlich vorhandenen Effekt nachzuweisen."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Fehler zweiter Art",
+  "back": "Ein vorhandener Effekt wird nicht erkannt, die Nullhypothese bleibt fälschlich bestehen."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Klug entscheiden",
+  "back": "Initiative der DGIM im Sinne von Choosing Wisely, die wenig nützliche oder schädliche Maßnahmen benennt."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "PICO",
+  "back": "Patient, Intervention, Comparison (Vergleich) und Outcome für die Formulierung klinischer Fragen."
+ },
+ {
+  "domain": "leitlinien_evidenz",
+  "front": "Shared Decision Making",
+  "back": "Arzt und Patient entscheiden gemeinsam auf Basis von Evidenz und Patientenpräferenzen."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was ist AMTS?",
+  "back": "Arzneimitteltherapiesicherheit: die Gesamtheit der Maßnahmen, die Medikationsfehler und vermeidbare unerwünschte Wirkungen verhindern."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Wofür steht PRISCUS?",
+  "back": "Eine deutsche Liste potenziell inadäquater Medikamente für ältere Menschen, aktuell in der Fassung 2.0, mit Alternativen."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was bedeutet FORTA?",
+  "back": "Fit fOR The Aged: Klassifikation von Arzneimitteln für Ältere von A (unverzichtbar) bis D (vermeiden)."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was gehört zu einem strukturierten Medikationsabgleich?",
+  "back": "Mehrere Quellen vergleichen (Patient, Angehörige, Hausarzt, Apotheke, Plan), Abweichungen klären und das Ergebnis dokumentieren."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Welche Formel nutzt man für die DOAK-Dosierung bei Niereninsuffizienz?",
+  "back": "Die Kreatinin-Clearance nach Cockcroft-Gault, nicht die eGFR."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Cockcroft-Gault für Männer?",
+  "back": "(140 minus Alter) mal Gewicht in kg, geteilt durch 72 mal Serumkreatinin in mg/dl. Bei Frauen wird das Ergebnis mit 0,85 multipliziert."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Metformin und Nierenfunktion?",
+  "back": "Kontraindiziert bei eGFR unter 30 ml/min, Dosisreduktion im Bereich 30 bis 45 ml/min, kein Neubeginn unter 45 ml/min."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Apixaban: Kriterien für 2,5 mg zweimal täglich bei Vorhofflimmern?",
+  "back": "Mindestens zwei von drei: Alter ab 80 Jahren, Gewicht bis 60 kg, Kreatinin ab 1,5 mg/dl."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Antidot von Dabigatran?",
+  "back": "Idarucizumab (Praxbind), ein spezifischer Antikörperfragment-Antagonist."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Therapie einer Blutung unter Phenprocoumon?",
+  "back": "Vitamin K und Prothrombinkomplexkonzentrat (PPSB), bei schwerer Blutung zusätzlich Kreislauf- und Blutungskontrolle."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Antidot von Heparin?",
+  "back": "Protamin, es bindet Heparin und neutralisiert es zum Teil."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Typische Zeichen der HIT Typ II?",
+  "back": "Thrombozytenabfall um mehr als die Hälfte zwischen Tag 5 und 14 unter Heparin, oft mit Thrombosen. Heparin stoppen, Alternativen wie Argatroban."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Warum kumuliert Morphin bei Niereninsuffizienz?",
+  "back": "Seine aktiven Metabolite (Morphin-6-Glucuronid) werden renal ausgeschieden und häufen sich an."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Opioide bei Niereninsuffizienz bevorzugt?",
+  "back": "Hydromorphon, Fentanyl und Buprenorphin, da sie kaum renal kumulierende aktive Metabolite bilden."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was ist die Regel zur Bedarfsmedikation bei Tumorschmerz?",
+  "back": "Schnell freisetzendes Opioid in etwa einem Sechstel bis einem Zehntel der Tagesdosis."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was verhindert man von Beginn an bei Opioidtherapie?",
+  "back": "Die opioidinduzierte Obstipation durch ein Laxans, da keine Toleranz entsteht."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Wirkdauer von Naloxon im Vergleich zu vielen Opioiden?",
+  "back": "Kürzer, deshalb ist nach Antagonisierung eine Überwachung nötig, weil die Atemdepression wiederkehren kann."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Gültigkeit eines Betäubungsmittelrezepts?",
+  "back": "Es muss innerhalb von sieben Tagen nach Ausstellung in der Apotheke vorgelegt werden."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was ist die 5-R-Regel?",
+  "back": "Richtiger Patient, Arzneimittel, Dosis, Applikationsart und Zeitpunkt vor jeder Medikamentengabe."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Warnzeichen unter Metamizol?",
+  "back": "Fieber, Halsschmerzen oder Schleimhautentzündungen als Hinweis auf eine Agranulozytose: absetzen, Differenzialblutbild."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Wirkung von Grapefruitsaft auf Arzneimittel?",
+  "back": "Hemmung von CYP3A4 im Darm, dadurch steigt die Bioverfügbarkeit etwa von Felodipin, Simvastatin und Ciclosporin."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Wirkung von Johanniskraut auf Arzneimittel?",
+  "back": "Induktion von CYP3A4 und P-Glykoprotein, Spiegel von DOAK, Ciclosporin oder Kontrazeptiva sinken."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Warum Paroxetin bei Tamoxifen meiden?",
+  "back": "Paroxetin hemmt CYP2D6 und verringert die Aktivierung von Tamoxifen zu Endoxifen."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Warum Omeprazol bei Clopidogrel meiden?",
+  "back": "Omeprazol hemmt CYP2C19 und kann die Aktivierung des Prodrugs Clopidogrel mindern. Pantoprazol ist bevorzugt."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Warum Allopurinol und Azathioprin nur mit Dosisreduktion?",
+  "back": "Allopurinol hemmt die Xanthinoxidase, 6-Mercaptopurin kumuliert, und eine Knochenmarksuppression droht."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was bedeutet Triple Whammy?",
+  "back": "Kombination aus ACE-Hemmer oder Sartan, Diuretikum und NSAR mit hohem Risiko eines akuten Nierenversagens."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Warum ACE-Hemmer in der Schwangerschaft meiden?",
+  "back": "Sie sind fetotoxisch, besonders im zweiten und dritten Trimenon (Nierenschäden, Oligohydramnie). Alternativen: Methyldopa, Nifedipin, Labetalol."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was ist Embryotox?",
+  "back": "Ein Beratungszentrum für Embryonaltoxikologie, das Arzneimittel in Schwangerschaft und Stillzeit bewertet."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Was bedeutet das schwarze umgekehrte Dreieck?",
+  "back": "Das Arzneimittel steht unter zusätzlicher Überwachung, Meldungen von Nebenwirkungen sind besonders erwünscht."
+ },
+ {
+  "domain": "pharmakologie_amts",
+  "front": "Wo meldet man den Verdacht auf eine unerwünschte Arzneimittelwirkung?",
+  "back": "Bei der Arzneimittelkommission der deutschen Ärzteschaft (AkdÄ) oder bei der Bundesoberbehörde (BfArM, PEI)."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "STEMI: Zielzeit für primäre PCI",
+  "back": "Innerhalb von 120 Minuten nach Diagnose (Erstkontakt); sonst Fibrinolyse und danach Angiographie nach 2 bis 24 Stunden."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Vier Basissubstanzen bei HFrEF",
+  "back": "ARNI oder ACE-Hemmer, Betablocker, Mineralkortikoidrezeptor-Antagonist und SGLT2-Hemmer."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Einteilung der Herzinsuffizienz nach LVEF",
+  "back": "HFrEF bis 40 Prozent, HFmrEF 41 bis 49 Prozent, HFpEF ab 50 Prozent."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "CHA2DS2-VASc: Punktevergabe",
+  "back": "Herzinsuffizienz 1, Hypertonie 1, Alter 75 oder mehr 2, Diabetes 1, Schlaganfall 2, Gefäßerkrankung 1, Alter 65 bis 74 1, weibliches Geschlecht 1."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Apixaban: Dosisreduktion",
+  "back": "2,5 mg zweimal täglich bei mindestens zwei von drei: Alter ab 80, Gewicht bis 60 kg, Kreatinin ab 1,5 mg/dl."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "GOLD-Gruppe E",
+  "back": "Mindestens zwei mittelschwere oder eine zur Hospitalisierung führende Exazerbation im Vorjahr."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "CRB-65",
+  "back": "Confusion, Atemfrequenz ab 30, Blutdruck systolisch unter 90 oder diastolisch bis 60, Alter ab 65; je ein Punkt."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "KDIGO-Stadien nach eGFR",
+  "back": "G1 ab 90, G2 60 bis 89, G3a 45 bis 59, G3b 30 bis 44, G4 15 bis 29, G5 unter 15 ml/min/1,73 m²."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Albuminurie-Kategorien",
+  "back": "A1 unter 30 mg/g, A2 30 bis 300 mg/g, A3 über 300 mg/g Albumin-Kreatinin-Ratio."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Hyponatriämie: Korrekturgrenze",
+  "back": "Anstieg um höchstens 8 bis 10 mmol/l in 24 Stunden wegen des Risikos der osmotischen Demyelinisierung."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Hyperkaliämie mit EKG-Veränderung: erste Maßnahme",
+  "back": "Kalziumglukonat intravenös; danach Insulin mit Glukose, Salbutamol und Elimination."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "DKA mit Kalium unter 3,3 mmol/l",
+  "back": "Insulin zurückstellen und Kalium ersetzen, bis der Wert mindestens 3,3 mmol/l beträgt."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Spontane bakterielle Peritonitis: Diagnosekriterium",
+  "back": "Neutrophile im Aszites mindestens 250 pro µl; Kultur kann negativ sein."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Akute Varizenblutung: Basismaßnahmen",
+  "back": "Vasoaktive Substanz, Antibiotikaprophylaxe und Endoskopie mit Ligatur innerhalb von 12 Stunden."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Sepsis-3: Definition",
+  "back": "Lebensbedrohliche Organdysfunktion durch dysregulierte Wirtsantwort auf Infektion, SOFA-Anstieg um mindestens 2."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Septischer Schock nach Sepsis-3",
+  "back": "Vasopressorbedarf für MAP ab 65 mmHg und Laktat über 2 mmol/l trotz Volumengabe."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Antibiotikagabe bei septischem Schock",
+  "back": "Innerhalb einer Stunde nach Erkennung, nach Abnahme von Blutkulturen."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Lungenembolie mit Schock: Therapie",
+  "back": "Systemische Thrombolyse, wenn keine absoluten Kontraindikationen vorliegen."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Endokarditis: Blutkulturen",
+  "back": "Mindestens drei Paare aus getrennten Punktionen vor Beginn der Antibiotika."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Symptomatische schwere Aortenstenose",
+  "back": "Klappenersatz chirurgisch oder per Katheter nach Heart-Team-Entscheidung; Vasodilatatoren meiden."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Perikarditis: Initialtherapie",
+  "back": "NSAR plus Colchicin; Kortikosteroide sind Reserve."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Riesenzellarteriitis: Vorgehen",
+  "back": "Glukokortikoide sofort beginnen und Temporalarterienbiopsie zeitnah anschließen."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Addison-Krise: Therapie",
+  "back": "Hydrocortison intravenös und Volumen, ohne die Diagnostik abzuwarten."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Ferritin und Entzündung",
+  "back": "Ferritin ist Akutphaseprotein und kann einen Eisenmangel maskieren; Transferrinsättigung hilft."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Blutdruckziel nach ESC 2024",
+  "back": "Systolisch 120 bis 129 mmHg, wenn gut vertragen."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "ESC 0/1-Stunden-Algorithmus",
+  "back": "Ausschluss eines Infarkts bei niedrigem hs-Troponin und fehlendem Anstieg nach einer Stunde."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Akute Pankreatitis: Ernährung",
+  "back": "Frühe orale Ernährung ist günstig; keine routinemäßige Antibiotikaprophylaxe."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "HCC-Screening bei Zirrhose",
+  "back": "Ultraschall alle sechs Monate."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Helicobacter-Kontrolle",
+  "back": "Mindestens vier Wochen nach Therapieende; PPI vorher pausieren."
+ },
+ {
+  "domain": "innere_medizin",
+  "front": "Methotrexat bei rheumatoider Arthritis",
+  "back": "Einmal wöchentlich, mit Folsäure; tägliche Einnahme ist ein gefährlicher Fehler."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Unkomplizierte Appendizitis, Therapieoptionen?",
+  "back": "Appendektomie als Standard, primär antibiotische Therapie nach Aufklärung über das Rezidivrisiko als Alternative."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Akute Cholezystitis: bevorzugtes Vorgehen?",
+  "back": "Frühe laparoskopische Cholezystektomie in den ersten Tagen."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Cholangitis mit Schock: wichtigste Maßnahme?",
+  "back": "Zeitnahe Gallengangsdrainage per ERCP neben Volumen und Antibiotika."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Divertikulitis ohne Abszess bei Immunkompetenten?",
+  "back": "Ambulant symptomatisch, Antibiotika können entfallen."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Perforierte Divertikulitis mit Peritonitis?",
+  "back": "Notfalloperation mit Herdsanierung, häufig Sigmaresektion mit Stoma."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Akute Mesenterialischämie: erster Schritt?",
+  "back": "CT-Angiographie, Gefäßchirurgie, Heparin bei Embolie."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Leichte biliäre Pankreatitis: Konzept?",
+  "back": "Frühe orale Ernährung, balancierte Flüssigkeit, Cholezystektomie im selben Aufenthalt."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Rupturiertes Bauchaortenaneurysma: Volumenziel?",
+  "back": "Permissive Hypotension, systolisch etwa 70 bis 90 mmHg, rasche Versorgung."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Tranexamsäure beim Polytrauma: Zeitfenster?",
+  "back": "Möglichst früh, spätestens innerhalb von drei Stunden."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Spannungspneumothorax: Vorgehen?",
+  "back": "Sofortige Entlastung, ohne Röntgen abzuwarten."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Tödliche Trias beim Trauma?",
+  "back": "Hypothermie, Azidose, Koagulopathie."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Nüchternzeiten vor Narkose?",
+  "back": "Feste Nahrung sechs Stunden, klare Flüssigkeit zwei Stunden."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Bridging bei Phenprocoumon: für wen?",
+  "back": "Bei hohem Thromboembolierisiko, etwa mechanische Mitralklappe."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Zeitpunkt der perioperativen Antibiotikaprophylaxe?",
+  "back": "Einzeldosis 30 bis 60 Minuten vor Hautschnitt."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Drei Zeitpunkte der WHO-Checkliste?",
+  "back": "Vor Narkoseeinleitung, vor Hautschnitt, vor Verlassen des Operationssaals."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Anastomoseninsuffizienz: typisches Zeitfenster und Diagnostik?",
+  "back": "Meist Tag 3 bis 7, CT mit Kontrastmittel."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Rektumkarzinom cT3 N positiv: Konzept?",
+  "back": "Neoadjuvante Therapie, danach totale mesorektale Exzision."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Asymptomatische Leistenhernie beim Mann?",
+  "back": "Abwartendes Verhalten ist vertretbar."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Cauda-equina-Syndrom: Therapie?",
+  "back": "Notfall-MRT und zeitnahe Dekompression."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Schenkelhalsfraktur im Alter: Zeitpunkt der Operation?",
+  "back": "Möglichst innerhalb von 24 Stunden."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Kompartmentsyndrom: Therapie?",
+  "back": "Dringliche Fasziotomie."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Septische Arthritis des Knies: Vorgehen?",
+  "back": "Notfallmäßige Spülung, Antibiotika nach Kulturentnahme."
+ },
+ {
+  "domain": "chirurgie_orthopaedie",
+  "front": "Osteoporose: Diagnosegrenze im DXA?",
+  "back": "T-Wert von minus 2,5 oder niedriger."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Wie ist akuter unspezifischer Kreuzschmerz zu behandeln?",
+  "back": "Aufklärung, Bewegung, kurzzeitige Analgesie, keine routinemäßige Bildgebung."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Warnzeichen für ein Kauda-equina-Syndrom?",
+  "back": "Sattelanästhesie, neue Blasen- oder Mastdarmstörung, beidseitige Beinausfälle: Notfall-MRT."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Abwendbar gefährliche Verläufe bei Brustschmerz?",
+  "back": "ACS, Lungenembolie, Aortendissektion, Spannungspneumothorax."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Wofür steht der Centor-Score?",
+  "back": "Fieber, Tonsillenexsudat, Lymphknoten und fehlender Husten zur Abschätzung der Streptokokken-Angina."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Antibiotika bei akuter Bronchitis ohne Pneumoniezeichen?",
+  "back": "In der Regel nicht, symptomatische Therapie genügt."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Erstlinie bei unkomplizierter Zystitis der Frau?",
+  "back": "Fosfomycin, Nitrofurantoin oder Pivmecillinam, bei leichten Beschwerden symptomatisch."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Ab welchem Praxiswert gilt Hypertonie nach ESC?",
+  "back": "Ab 140/90 mmHg, bestätigt durch Mehrfach-, Selbst- oder 24-Stunden-Messung."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Intervall der Gesundheitsuntersuchung?",
+  "back": "Ab 35 Jahren alle drei Jahre, zwischen 18 und 34 Jahren einmalig."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Intervall des Hautkrebsscreenings?",
+  "back": "Ab 35 Jahren alle zwei Jahre."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Wer erhält das Aortenaneurysma-Screening?",
+  "back": "Männer ab 65 Jahren einmalig per Ultraschall."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Altersgrenzen des Mammographie-Screenings?",
+  "back": "Frauen von 50 bis 75 Jahren, alle zwei Jahre."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Zervixkarzinom-Früherkennung ab 35?",
+  "back": "HPV-Test und Zytologie als Ko-Test alle drei Jahre."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Wann besteht Anspruch auf einen Medikationsplan?",
+  "back": "Ab drei dauerhaft verordneten systemisch wirkenden Arzneimitteln (§ 31a SGB V)."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Ziel der Medikationsüberprüfung bei Polypharmazie?",
+  "back": "Riskante oder unnötige Wirkstoffe erkennen und absetzen, zum Beispiel mit PRISCUS oder STOPP/START."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Wozu dient der Timed-Up-and-Go-Test?",
+  "back": "Zur schnellen Einschätzung von Mobilität und Sturzrisiko."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Basislabor bei Demenzverdacht?",
+  "back": "Unter anderem TSH und Vitamin B12 zum Ausschluss reversibler Ursachen."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Wann ist bei Vorhofflimmern eine orale Antikoagulation indiziert?",
+  "back": "Beim Mann ab einem CHA2DS2-VASc-Score von 2, bevorzugt mit DOAK."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Gewichtskontrolle bei Herzinsuffizienz?",
+  "back": "Meldung bei mehr als 2 kg Zunahme innerhalb von drei Tagen."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Diagnosekriterium der COPD?",
+  "back": "FEV1/FVC unter 0,7 nach Bronchodilatation in der Spirometrie."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Was regelt § 37b SGB V?",
+  "back": "Die spezialisierte ambulante Palliativversorgung (SAPV)."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Todesarten bei der Leichenschau?",
+  "back": "Natürlich, nicht natürlich oder ungeklärt, die beiden letzten verlangen Polizeiverständigung."
+ },
+ {
+  "domain": "allgemeinmedizin",
+  "front": "Kennzeichen eines abklärungsbedürftigen Gewichtsverlusts?",
+  "back": "Mehr als 5 Prozent ungewollt innerhalb von sechs bis zwölf Monaten."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Nüchternheit vor elektiver Narkose?",
+  "back": "Sechs Stunden feste Nahrung, zwei Stunden klare Flüssigkeiten."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "ASA IV?",
+  "back": "Schwere systemische Erkrankung mit ständiger Lebensbedrohung, zum Beispiel instabile Angina in Ruhe."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Wann Koniotomie?",
+  "back": "Bei der Situation can't intubate, can't oxygenate, wenn Atemwegsalternativen fehlschlagen."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Succinylcholin: wichtige Kontraindikationen?",
+  "back": "Hyperkaliämie, Muskeldystrophie, späte Verbrennungsphase, maligne Hyperthermie in der Anamnese."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Therapie der malignen Hyperthermie?",
+  "back": "Triggersubstanzen stoppen, hochdosiert Sauerstoff, Dantrolen 2,5 mg/kg intravenös, Kühlung."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Therapie der LAST?",
+  "back": "Lipidemulsion 20 Prozent, Bolus 1,5 ml/kg, plus Krampfbehandlung und Reanimation nach Standard mit reduziertem Adrenalin."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Abstand NMH und Spinalanästhesie?",
+  "back": "Zwölf Stunden nach prophylaktischer, 24 Stunden nach therapeutischer Dosis."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Apfel-Score: Risikofaktoren?",
+  "back": "Weibliches Geschlecht, Nichtraucher, PONV oder Kinetose in der Anamnese, postoperative Opioide."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Berlin-Definition ARDS: Schweregrade?",
+  "back": "Mild: PaO2/FiO2 200 bis 300, moderat 100 bis 200, schwer bis 100 mmHg, jeweils bei PEEP von mindestens 5 cmH2O."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Lungenprotektive Beatmung: Zielwerte?",
+  "back": "Tidalvolumen etwa 6 ml/kg ideales Körpergewicht, Plateaudruck bis 30 cmH2O."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Ideales Körpergewicht Mann?",
+  "back": "50 kg plus 0,91 mal (Körpergröße in cm minus 152,4)."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Wann Bauchlagerung bei ARDS?",
+  "back": "Bei schwerem ARDS mit PaO2/FiO2 unter 150 mmHg, über mindestens zwölf bis sechzehn Stunden pro Sitzung."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Definition septischer Schock (Sepsis-3)?",
+  "back": "Vasopressoren für MAP 65 mmHg und Laktat über 2 mmol/l trotz ausreichender Volumengabe."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Vasopressor der ersten Wahl in der Sepsis?",
+  "back": "Noradrenalin, bei Bedarf ergänzt durch Vasopressin."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Zielbereich Blutzucker beim Intensivpatienten?",
+  "back": "140 bis 180 mg/dl."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Cuffdruck bei Intubation?",
+  "back": "20 bis 30 cmH2O."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Rapid-Shallow-Breathing-Index?",
+  "back": "Atemfrequenz geteilt durch Tidalvolumen in Litern. Werte über etwa 105 sprechen für ein Weaning-Versagen."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Zerebraler Perfusionsdruck?",
+  "back": "CPP gleich mittlerer arterieller Druck minus intrakranieller Druck, Zielbereich 60 bis 70 mmHg."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Transfusionsschwelle beim Intensivpatienten?",
+  "back": "Restriktiv, etwa Hb unter 7 g/dl, bei kardialer Ischämie höher."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Tranexamsäure beim Trauma?",
+  "back": "1 g über zehn Minuten, dann 1 g über acht Stunden, möglichst in den ersten drei Stunden."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Medikamente bei Kammerflimmern nach der dritten Defibrillation?",
+  "back": "Adrenalin 1 mg und Amiodaron 300 mg intravenös."
+ },
+ {
+  "domain": "anaesthesie_intensiv",
+  "front": "Wer darf den irreversiblen Hirnfunktionsausfall feststellen?",
+  "back": "Zwei qualifizierte Fachärzte, die nicht an Entnahme oder Transplantation beteiligt sind."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Blutdruckziel vor systemischer Lyse",
+  "back": "Unter 185/110 mmHg."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Blutdruckziel nach Lyse",
+  "back": "Unter 180/105 mmHg."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Standardzeitfenster der systemischen Lyse",
+  "back": "4,5 Stunden nach Symptombeginn."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Thrombektomie im erweiterten Zeitfenster",
+  "back": "Bis 24 Stunden bei Mismatch in der Bildgebung (DAWN, DEFUSE 3)."
+ },
+ {
+  "domain": "neurologie",
+  "front": "INR-Grenze für die Lyse unter Vitamin-K-Antagonisten",
+  "back": "Ein INR über 1,7 ist eine Kontraindikation."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Duale Plättchenhemmung bei leichtem Schlaganfall",
+  "back": "ASS plus Clopidogrel für 21 Tage, dann Monotherapie."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Sekundärprophylaxe bei nichtvalvulärem Vorhofflimmern",
+  "back": "Direktes orales Antikoagulans statt Vitamin-K-Antagonist."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Symptomatische Karotisstenose 70 bis 99 Prozent",
+  "back": "Revaskularisation, möglichst innerhalb von 2 Wochen."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Subarachnoidalblutung: Prophylaxe der verzögerten Ischämie",
+  "back": "Nimodipin 60 mg alle 4 Stunden über 21 Tage."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Sinusvenenthrombose: Therapie",
+  "back": "Therapeutische Antikoagulation, auch bei kleiner Einblutung."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Status epilepticus: Erstlinie",
+  "back": "Lorazepam 0,1 mg/kg i.v. (maximal 4 mg) oder Midazolam 10 mg i.m. bei über 40 kg."
+ },
+ {
+  "domain": "neurologie",
+  "front": "ESETT-Studie, Aussage",
+  "back": "Levetiracetam, Valproat und Fosphenytoin sind in der zweiten Linie gleichwertig wirksam."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Antikonvulsivum der Wahl bei Absence-Epilepsie",
+  "back": "Ethosuximid."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Valproat bei Frauen im gebärfähigen Alter",
+  "back": "Wegen Teratogenität meiden, Lamotrigin oder Levetiracetam bevorzugen, Folsäure geben."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Guillain-Barré-Syndrom: Therapie",
+  "back": "IVIG oder Plasmapherese, keine Kortikosteroide."
+ },
+ {
+  "domain": "neurologie",
+  "front": "MS-Schubtherapie",
+  "back": "Methylprednisolon 1000 mg i.v. täglich über 3 bis 5 Tage."
+ },
+ {
+  "domain": "neurologie",
+  "front": "McDonald-Kriterien",
+  "back": "Dissemination im Raum und in der Zeit."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Bakterielle Meningitis: Sofortmaßnahmen",
+  "back": "Antibiotika innerhalb einer Stunde, Dexamethason vor oder mit der ersten Gabe."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Herpes-simplex-Enzephalitis: Therapie",
+  "back": "Aciclovir 10 mg/kg i.v. alle 8 Stunden, sofort bei Verdacht."
+ },
+ {
+  "domain": "neurologie",
+  "front": "Wernicke-Enzephalopathie: Therapie",
+  "back": "Thiamin i.v. vor oder mit der Glukose."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Suizidalität erfragen",
+  "back": "Direkt nach Gedanken, Plan, Mitteln und Absicht fragen; das erhöht das Risiko nicht."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Einwilligungsfähigkeit: vier Kriterien",
+  "back": "Verstehen, Bewerten, Urteilsbildung und Äußern einer Entscheidung."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Delir: Vorgehen",
+  "back": "Auslöser suchen und behandeln; Benzodiazepine meiden außer bei Alkohol- oder Benzodiazepinentzug."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Thiamin vor Glukose",
+  "back": "Bei Alkoholkranken zur Vermeidung einer Wernicke-Enzephalopathie."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Delirium tremens: Zeitfenster",
+  "back": "Typisch 48 bis 72 Stunden nach dem letzten Alkohol, mit vegetativen Zeichen und Halluzinationen."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Antidepressiva: Wirklatenz",
+  "back": "Beurteilung der Wirkung nach zwei bis vier Wochen in ausreichender Dosis."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Erhaltungstherapie nach Depression",
+  "back": "Etwa vier bis neun Monate nach Remission, bei Rezidiven länger."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Therapieresistente Schizophrenie",
+  "back": "Kein Ansprechen auf zwei Antipsychotika über je mindestens sechs Wochen; dann Clozapin."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Clozapin: Kontrolle",
+  "back": "Neutrophile wegen Agranulozytose, zudem Myokarditis, Krampfanfälle, Obstipation."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Frühdyskinesie",
+  "back": "Akute Muskelkrämpfe nach Antipsychotika; Behandlung mit Biperiden."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Malignes neuroleptisches Syndrom",
+  "back": "Fieber, Rigor, Bewusstseinsstörung, CK erhöht; Neuroleptikum absetzen, Intensivtherapie."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Serotoninsyndrom",
+  "back": "Klonus, Hyperreflexie, Schwitzen, Fieber bei serotonergen Substanzen."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Lithium: Zielspiegel",
+  "back": "0,6 bis 0,8 mmol/l in der Erhaltung; Gefahr durch NSAR, ACE-Hemmer, Thiazide."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Lithium: Kontrollen unter Therapie",
+  "back": "Lithiumspiegel (0,6 bis 0,8 mmol/l), Kreatinin, TSH und Kalzium regelmäßig; Spiegel steigt bei Dehydratation, NSAR und ACE-Hemmern."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Zwangsstörung: Therapie",
+  "back": "Kognitive Verhaltenstherapie mit Exposition und Reaktionsverhinderung, ggf. SSRI."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Katatonie: Mittel der Wahl",
+  "back": "Lorazepam; bei Versagen EKT."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Refeeding-Syndrom",
+  "back": "Hypophosphatämie, Hypokaliämie, Rhythmusstörungen bei Wiederernährung; Elektrolyte und Thiamin kontrollieren."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Bipolar I versus II",
+  "back": "Typ I: mindestens eine manische Episode; Typ II: Hypomanien und Depressionen."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Akathisie",
+  "back": "Quälende innere Unruhe unter Antipsychotika; Dosisreduktion oder Betablocker."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Metabolisches Monitoring unter Antipsychotika",
+  "back": "Gewicht, Taillenumfang, Glukose oder HbA1c, Blutfette, Blutdruck."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Wie ist Fieber bei Säuglingen rektal definiert?",
+  "back": "Rektale Temperatur ab 38,0 °C."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Wie geht man mit Fieber im Alter unter 3 Monaten um?",
+  "back": "Als Notfall: stationäre Sepsisdiagnostik mit Blutbild, CRP, Blutkultur, Urin und gegebenenfalls Liquor sowie frühe Antibiose."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Welche Urinprobe ist bei Kleinkindern verlässlich?",
+  "back": "Katheterurin oder suprapubische Punktion, nicht Beutelurin."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Therapie bei Pseudokrupp?",
+  "back": "Dexamethason oral (etwa 0,15 mg/kg), bei Stridor in Ruhe zusätzlich inhalatives Adrenalin."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Therapie der Bronchiolitis?",
+  "back": "Supportiv: Sauerstoff, Nasenpflege, Ernährung. Antibiotika, Steroide und Salbutamol sind nicht routinemäßig indiziert."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Kriterien des einfachen Fieberkrampfes?",
+  "back": "Generalisiert, kürzer als 15 Minuten, nur ein Anfall innerhalb von 24 Stunden, Alter von 6 Monaten bis 5 Jahren."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Diazepam rektal im Krampfanfall: Dosierung?",
+  "back": "5 mg bei unter 15 kg, 10 mg ab 15 kg."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Wie schätzt man das Gewicht (APLS-Formel) bei Kindern von 1 bis 5 Jahren?",
+  "back": "(Alter in Jahren plus 4) mal 2."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Adrenalindosis bei kindlicher Reanimation?",
+  "back": "10 Mikrogramm pro kg intravenös oder intraossär."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Verhältnis Kompression zu Beatmung bei Kindern (professionelle Helfer)?",
+  "back": "15:2 nach fünf initialen Beatmungen."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Defibrillationsenergie bei Kindern?",
+  "back": "4 J/kg."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Flüssigkeitsbolus im kindlichen Schock?",
+  "back": "10 ml/kg isotoner kristalloider Lösung, danach Re-Evaluation."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Wie lautet die 4-2-1-Regel?",
+  "back": "4 ml/kg/h für die ersten 10 kg, 2 ml/kg/h für die nächsten 10 kg, 1 ml/kg/h darüber."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Zeitfenster der U3 und U4?",
+  "back": "U3: 4. bis 5. Lebenswoche (mit Hüftsonografie), U4: 3. bis 4. Lebensmonat."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Zeitfenster der U7, U7a und U8?",
+  "back": "U7: 21. bis 24., U7a: 34. bis 36., U8: 46. bis 48. Lebensmonat."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Pneumokokkenimpfung im Säuglingsalter (STIKO)?",
+  "back": "2+1-Schema mit 2, 4 und 11 Monaten bei reif Geborenen."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Wie lauten die Kernkriterien des Kawasaki-Syndroms?",
+  "back": "Fieber von mindestens 5 Tagen plus vier von fünf Kriterien (Konjunktivitis, Mundveränderungen, Exanthem, zervikale Lymphknoten, Extremitätenveränderungen). Therapie mit IVIG und ASS."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Typische Laborkonstellation der Pylorusstenose?",
+  "back": "Hypochlorämische, hypokaliämische metabolische Alkalose."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Wann liegt eine Pubertas praecox vor?",
+  "back": "Pubertätszeichen bei Mädchen vor 8 Jahren, bei Jungen vor 9 Jahren."
+ },
+ {
+  "domain": "paediatrie",
+  "front": "Erstmaßnahme bei Anaphylaxie im Kindesalter?",
+  "back": "Adrenalin i.m. 0,01 mg/kg (maximal 0,5 mg) in den Oberschenkel."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Definition der Präeklampsie?",
+  "back": "Hypertonie nach der 20. SSW mit Proteinurie oder Organbeteiligung."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Antikonvulsivum der Wahl bei Eklampsie?",
+  "back": "Magnesiumsulfat, Antidot Kalziumgluconat."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Welche Antihypertensiva sind in der Schwangerschaft bewährt?",
+  "back": "Nifedipin, Labetalol, Urapidil, Methyldopa; ACE-Hemmer sind kontraindiziert."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Medikamentöse Präeklampsieprävention?",
+  "back": "Niedrig dosierte ASS, früh begonnen vor der 16. SSW."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Die vier T der postpartalen Blutung?",
+  "back": "Tonus, Trauma, Tissue, Thrombin."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Erstmaßnahme bei Uterusatonie?",
+  "back": "Uterusmassage und Oxytocin."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Späte Dezelerationen im CTG bedeuten?",
+  "back": "Hinweis auf uteroplazentare Insuffizienz."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Variable Dezelerationen bedeuten?",
+  "back": "Meist Nabelschnurkompression."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Fetalblutanalyse: pathologischer pH?",
+  "back": "Unter 7,20."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Entscheidungs-Entbindungs-Zeit bei Notsectio?",
+  "back": "Möglichst höchstens 20 Minuten."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Antenatale Lungenreifung: Substanz und Zeitraum?",
+  "back": "Betamethason, 24+0 bis 33+6 SSW."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Neuroprotektion bei Frühgeburt vor 32 SSW?",
+  "back": "Magnesiumsulfat."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "GBS-Screening: Zeitpunkt und Prophylaxe?",
+  "back": "35+0 bis 37+6 SSW, intrapartal Penicillin G."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Rhesusprophylaxe: wann?",
+  "back": "Um die 28. SSW und innerhalb von 72 Stunden nach der Geburt."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Grenzwerte des 75-g-oGTT in der Schwangerschaft?",
+  "back": "Nüchtern 92, nach 1 h 180, nach 2 h 153 mg/dl, ein Wert genügt."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Zervixkarzinom-Screening ab 35 Jahren?",
+  "back": "Alle drei Jahre HPV-Test plus Zytologie."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Mammographie-Screening: Altersgruppe und Intervall?",
+  "back": "50 bis 75 Jahre, alle zwei Jahre."
+ },
+ {
+  "domain": "gynaekologie_geburtshilfe",
+  "front": "Schulterdystokie: erste Maßnahmen?",
+  "back": "McRoberts-Manöver mit suprapubischem Druck, kein Fundusdruck."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wie lautet das Verhältnis von Kompressionen zu Beatmungen beim Erwachsenen?",
+  "back": "30 zu 2. Kompressionen mit 100 bis 120 pro Minute und 5 bis 6 cm Tiefe."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wann wird Adrenalin bei Kammerflimmern gegeben?",
+  "back": "1 mg intravenös nach dem dritten Schock, danach alle 3 bis 5 Minuten."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wie dosiert man Amiodaron beim Kammerflimmern?",
+  "back": "300 mg nach dem dritten Schock und 150 mg nach dem fünften Schock."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welche reversiblen Ursachen gibt es beim Kreislaufstillstand?",
+  "back": "Hypoxie, Hypovolämie, Hypo- oder Hyperkaliämie, Hypo- oder Hyperthermie, Tamponade, Intoxikation, Thrombose, Spannungspneumothorax."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welche Sofortmaßnahme gilt bei Anaphylaxie?",
+  "back": "Adrenalin 0,3 bis 0,5 mg intramuskulär in den lateralen Oberschenkel, beim Kind 0,01 mg pro Kilogramm."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welche Sauerstoffsättigung ist bei COPD das Ziel?",
+  "back": "88 bis 92 Prozent."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wie sieht die STEMI-Strategie nach ESC aus?",
+  "back": "Primäre PCI innerhalb von 120 Minuten nach Diagnose, sonst Fibrinolyse innerhalb von zehn Minuten."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wie sieht das Zeitfenster der Lyse beim Schlaganfall aus?",
+  "back": "Intravenöse Thrombolyse bis 4,5 Stunden nach Symptombeginn, Thrombektomie bei großem Gefäßverschluss auch später."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Was ist die Erstlinie beim Status epilepticus?",
+  "back": "Ein Benzodiazepin, zum Beispiel Lorazepam intravenös oder Midazolam intramuskulär."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welche GCS-Spanne gilt?",
+  "back": "3 bis 15 Punkte, Intubation wird bei einem Wert von höchstens 8 erwogen."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wofür steht das x in xABCDE?",
+  "back": "Für die kritische, lebensbedrohliche Blutung, die zuerst gestoppt wird."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wie dosiert man Tranexamsäure beim Trauma?",
+  "back": "1 g über 10 Minuten, möglichst innerhalb von drei Stunden, danach 1 g über 8 Stunden."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Was ist die Parkland-Formel?",
+  "back": "4 ml pro Kilogramm und Prozent verbrannter Körperoberfläche in 24 Stunden, die Hälfte in den ersten acht Stunden."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welches Antidot gilt bei Opioidvergiftung?",
+  "back": "Naloxon, titriert bis zur ausreichenden Spontanatmung."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welches Antidot gilt bei Paracetamolvergiftung?",
+  "back": "Acetylcystein, gesteuert nach Spiegel und Nomogramm."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welches Antidot gilt bei Cyanidvergiftung?",
+  "back": "Hydroxocobalamin."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welche Sichtungskategorien gibt es?",
+  "back": "I rot sofort, II gelb aufgeschoben dringlich, III grün minderschwer, IV blau abwartend, V schwarz tot."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Welche Zielzeit hat die Kategorie orange im Manchester-Triage-System?",
+  "back": "Behandlung innerhalb von 10 Minuten."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wie sichert man die Tubuslage am zuverlässigsten?",
+  "back": "Mit kontinuierlicher Kapnographiekurve."
+ },
+ {
+  "domain": "notfallmedizin",
+  "front": "Wie beginnt die Reanimation bei Ertrinkenden?",
+  "back": "Mit fünf initialen Beatmungen, beim Kind danach 15 zu 2."
+ }
+]
